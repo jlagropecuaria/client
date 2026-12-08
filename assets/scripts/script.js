@@ -205,20 +205,38 @@ const produtosRacoes = [
     imagem: "https://qualis.gestor909.com.br/fotos/p_31_20220919_195853_1.jpg",
   },
   {
+    nome: "FUBÁ 25KG",
+    preco: "R$59,00 / Granel = 2,50 o Quilo",
+    imagem:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt0I2HXWclJBr_RsVIH6z0GJC-jpfmqhYMU5rPIzuR5A&s",
+  },
+  {
     nome: "FUBÁ 40KG",
-    preco: "R$79,00 / Granel = 2,99 o Quilo",
+    preco: "R$79,00 / Granel = 2,50 o Quilo",
+    imagem:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt0I2HXWclJBr_RsVIH6z0GJC-jpfmqhYMU5rPIzuR5A&s",
+  },
+  {
+    nome: "Quirelão 25KG",
+    preco: "R$59,00 / Granel = 2,50 o Quilo",
     imagem:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt0I2HXWclJBr_RsVIH6z0GJC-jpfmqhYMU5rPIzuR5A&s",
   },
   {
     nome: "Quirelão 40KG",
-    preco: "R$79,00 / Granel = 2,99 o Quilo",
+    preco: "R$79,00 / Granel = 2,50 o Quilo",
+    imagem:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt0I2HXWclJBr_RsVIH6z0GJC-jpfmqhYMU5rPIzuR5A&s",
+  },
+  {
+    nome: "Quirela Média 25KG",
+    preco: "R$59,00 / Granel = 2,50 o Quilo",
     imagem:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt0I2HXWclJBr_RsVIH6z0GJC-jpfmqhYMU5rPIzuR5A&s",
   },
   {
     nome: "Quirela Fina 25KG",
-    preco: "R$59,00 / Granel = 2,99 o Quilo",
+    preco: "R$59,00 / Granel = 2,50 o Quilo",
     imagem:
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt0I2HXWclJBr_RsVIH6z0GJC-jpfmqhYMU5rPIzuR5A&s",
   },
@@ -227,6 +245,12 @@ const produtosRacoes = [
     preco: "R$79,00 / Granel = 3,99 o Quilo",
     imagem:
       "https://belarina.com.br/wp-content/uploads/2021/05/FARELO-BELARINA-40KG-RF.png",
+  },
+  {
+    nome: "Milho 25KG",
+    preco: "R$50,00 / Granel = 2,50 o Quilo",
+    imagem:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt0I2HXWclJBr_RsVIH6z0GJC-jpfmqhYMU5rPIzuR5A&s",
   },
   {
     nome: "Milho 50KG",
