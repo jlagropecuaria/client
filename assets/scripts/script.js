@@ -491,6 +491,12 @@ const produtosRacoes = [
       "https://http2.mlstatic.com/D_NQ_NP_2X_672489-MLB76634451669_052024-F-racao-coelho-e-roedores-funny-bunny-delicias-da-horta-18kg.webp",
   },
   {
+    nome: "Alimento Papa Gold Pássaros Filhotes Refil 400g (Papinha)",
+    preco: "R$30,00",
+    imagem:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_883442-MLB116579913719_082026-F-alimento-papa-gold-passaros-filhotes-refil-400g-c-2-unid.webp",
+  },
+  {
     nome: "Ração Papagaio 500g",
     preco: "R$12,00",
     imagem:
@@ -965,6 +971,12 @@ const produtosRemedios = [
     preco: "R$15,00",
     imagem:
       "https://http2.mlstatic.com/D_NQ_NP_2X_724693-MLA111077658211_042026-F.webp",
+  },
+  {
+    nome: "Vermífugo Amplo Especto Cães-gatos Vermi Plus Oral 20ml",
+    preco: "R$30,00",
+    imagem:
+      "https://http2.mlstatic.com/D_NQ_NP_2X_739846-MLB108310274902_032026-F-vermifugo-amplo-especto-caesgatos-vermi-plus-oral-20ml.webp",
   },
   {
     nome: "Vermífugo Equino Equivet Gold 6,42g vetbras Pasta Oral Para Cavalos",
